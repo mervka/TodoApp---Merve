@@ -38,8 +38,8 @@ The main goal of the app is to practice basic MAUI controls (Entry, DatePicker, 
    git clone https://github.com/mervka/TodoApp---Merve.git
    cd TodoApp---Merve
    
-1. Open the solution in Rider (or Visual Studio) and restore NuGet packages if needed.
-2. Select a startup project/target:
+2. Open the solution in Rider (or Visual Studio) and restore NuGet packages if needed.
+3. Select a startup project/target:
   - For Android: choose an Android emulator or a connected device
   - For iOS: choose an iOS simulator or device (with the required Xcode version installed)
-3. Build and run the project from the IDE (Run / Play button).
+4. Build and run the project from the IDE (Run / Play button).
