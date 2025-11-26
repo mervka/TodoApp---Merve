@@ -40,6 +40,6 @@ The main goal of the app is to practice basic MAUI controls (Entry, DatePicker, 
    
 1. Open the solution in Rider (or Visual Studio) and restore NuGet packages if needed.
 2. Select a startup project/target:
-3. For Android: choose an Android emulator or a connected device
-  For iOS: choose an iOS simulator or device (with the required Xcode version installed)
-4. Build and run the project from the IDE (Run / Play button).
+  - For Android: choose an Android emulator or a connected device
+  - For iOS: choose an iOS simulator or device (with the required Xcode version installed)
+3. Build and run the project from the IDE (Run / Play button).
