@@ -1,4 +1,4 @@
-# CetTodoApp
+# TodoApp
 
 This is a simple cross-platform todo application built with .NET MAUI as part of the CET301 course.
 
